@@ -130,6 +130,5 @@ DevTrack-AI/
 ## 🤝 Team
 
 Team Name: AI Avengers
-Project: DevTrack AI
-
+Team Lead: Shaik Suhail
 ---
